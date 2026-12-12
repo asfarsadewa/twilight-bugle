@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.6-sunburst",
+  "mode": "edit",
+  "size": "1024x1024",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "quality": "high",
+  "background": "transparent",
+  "prompt": "prompts/ines-arms.prompt",
+  "prompt_sha256": "4238c0181cd7f1ba4698c32905db86275ab87e97d1526e32ca65fece13ae0ec8",
+  "raw_sha256": "f5a2639a2f6dc004d7868611b2a70f68f8e0686d9077f30360169d6610a61130",
+  "generation_seconds": 45.0,
+  "reference": "key-art.png",
+  "reference_sha256": "b37f49869aa8bf32e47a8133c69c6758594f31cf90a4845e79c099a8b50a7bbe",
+  "cut_files": {
+    "ines-armA.webp": "60a9d7630da77ee755dd7700fa96fd8e7c9fc293675d41fe359552ed6f5ff89a",
+    "ines-armB.webp": "97f71337dc60ebb5303a103ae21ede7abb98a7818bdc18e547349fec372758b9",
+    "ines-foreA.webp": "f9ea6f22749e4f7fe29450443f8f3473b0b9e6baae54f91f2b27a57614636066",
+    "ines-foreB.webp": "59133467bdda0745eb324385c01b0292b0735da043006707fc3e38bcc9cb2956"
+  }
+}

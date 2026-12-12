@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.6-sunburst",
+  "mode": "edit",
+  "size": "1024x1024",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "quality": "high",
+  "background": "transparent",
+  "prompt": "prompts/buyer.prompt",
+  "prompt_sha256": "9fda76956aed99d4946fd2ac8f72dad43a8568c9cec0af0ed4eaf2a7f8def92c",
+  "raw_sha256": "d5f0bccfbf462529b4b3d44f0575c358f89d4161754c9e10b8438adc7323455a",
+  "generation_seconds": 37.5,
+  "reference": "key-art.png",
+  "reference_sha256": "b37f49869aa8bf32e47a8133c69c6758594f31cf90a4845e79c099a8b50a7bbe",
+  "cut_files": {
+    "buyer-body.webp": "4a6aad410abfce665facc06bd3374156f024f347b2b65b38c5ada14e73282916",
+    "buyer-armB.webp": "db2ec48ec5c3b105f2657bdb574dc4b5be19f1ff48b35513906af770303ac669",
+    "buyer-foreB.webp": "2e1efd7cd7e0927bac8fef3bb77713e6162694f6a487d3eaf64edf41d1ad166e"
+  }
+}

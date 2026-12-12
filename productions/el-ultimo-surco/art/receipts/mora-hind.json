@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.6-sunburst",
+  "mode": "edit",
+  "size": "1024x1024",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "quality": "high",
+  "background": "transparent",
+  "prompt": "prompts/mora-hind.prompt",
+  "prompt_sha256": "36e5977a7876d156749bdcfbb85f64d070242374b4668496a40f64e260287324",
+  "raw_sha256": "6c15938c7cd22d19923d1dc9ed404c9c6e45df5d5a3628fda0f62db202326ff9",
+  "generation_seconds": 36.3,
+  "reference": "key-art.png",
+  "reference_sha256": "b37f49869aa8bf32e47a8133c69c6758594f31cf90a4845e79c099a8b50a7bbe",
+  "cut_files": {
+    "mora-thighA.webp": "9bd167a86e54622c4a6d1d53caa0178854c12269fad458ef7634c160af67feff",
+    "mora-thighB.webp": "d07bdd0640d931adc1d6f1785fa36f17065a050390749102357b667c989db832",
+    "mora-shinA.webp": "51082a8f9036425b7b48b1380ffae0ab61bad0bcfb89e575260fb40e6defd728",
+    "mora-shinB.webp": "105f39dd3503a8bda7b95a6a0b7beb59bdef2cc4c8cfa5e873d0009d78c91968"
+  }
+}

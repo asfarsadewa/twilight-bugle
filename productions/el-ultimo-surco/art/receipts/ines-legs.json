@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.6-sunburst",
+  "mode": "edit",
+  "size": "1024x1024",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "quality": "high",
+  "background": "transparent",
+  "prompt": "prompts/ines-legs.prompt",
+  "prompt_sha256": "b3ee65e9ba0781932df072b2e9007bc99cdc619ded34005d1a9cecc1372ce4a7",
+  "raw_sha256": "407be19d29850251e21e975def78694cae073134e6b6cb0ca0c1e4d01fcfe21a",
+  "generation_seconds": 37.6,
+  "reference": "key-art.png",
+  "reference_sha256": "b37f49869aa8bf32e47a8133c69c6758594f31cf90a4845e79c099a8b50a7bbe",
+  "cut_files": {
+    "ines-thighA.webp": "444ec821c0e3d868165022489c423a3341030aca41d1c3798f5192d38ffa6802",
+    "ines-thighB.webp": "1a5ac624fac0b479edad57bd09d3279f2628bfed6ef5739519c6ff17d3300303",
+    "ines-shinA.webp": "bb48faba5a5f853d6bdb5ee54ebad4a92195960eff900eda6318eba159473160",
+    "ines-shinB.webp": "1912658d01b0144f2439da1f80910339c5f21c3560487d058bbf7780465e1133"
+  }
+}

@@ -12,9 +12,9 @@ const GAP = 0.32;
 /** Just in front of the proscenium wall. */
 const Z = -0.2;
 
-type Lang = 'zh' | 'en' | 'id' | 'fr' | 'jv' | 'ko' | 'it' | 'ja' | 'ru';
+type Lang = NonNullable<Production['master']['sung']>;
 /** The two titles under the lead, by the lead language. */
-const UNDER: Record<Lang, [Lang, Lang]> = { zh: ['en', 'id'], id: ['en', 'zh'], en: ['id', 'zh'], fr: ['zh', 'id'], jv: ['zh', 'en'], ko: ['id', 'en'], it: ['id', 'en'], ja: ['id', 'en'], ru: ['id', 'en'] };
+const UNDER: Record<Lang, [Lang, Lang]> = { zh: ['en', 'id'], id: ['en', 'zh'], en: ['id', 'zh'], fr: ['zh', 'id'], es: ['id', 'en'], jv: ['zh', 'en'], ko: ['id', 'en'], it: ['id', 'en'], ja: ['id', 'en'], ru: ['id', 'en'] };
 
 interface Slot {
   id: string | null;
@@ -205,7 +205,7 @@ export async function printPoster(p: Production): Promise<HTMLCanvasElement> {
   // A Gaelic title leads the poster. English and Indonesian go below it.
   const rest: [Lang, Lang] = p.title.gd ? ['en', 'id'] : UNDER[lead];
   const title = (l: Lang) => p.title[l] ?? p.title.en;
-  const all = `${p.title.zh}${p.title.en}${p.title.id}${p.title.fr ?? ''}${p.title.jv ?? ''}${p.title.ko ?? ''}${p.title.it ?? ''}${p.title.ja ?? ''}${p.title.gd ?? ''}${p.title.ru ?? ''}`;
+  const all = Object.values(p.title).join('');
   await Promise.all([
     document.fonts.load('900 80px "Noto Serif SC"', all),
     document.fonts.load('900 80px "Noto Serif KR"', all),

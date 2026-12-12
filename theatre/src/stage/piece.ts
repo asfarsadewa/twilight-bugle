@@ -343,7 +343,7 @@ export class Puppet extends Piece {
     // this is recomputed from the authored pose on every frame, including when seeking backwards.
     let lowerBody = 0;
     for (const c of this.spec.puppet!.chains ?? []) {
-      if (!c.target.startsWith('foot') || tl.value(`${this.id}.${c.target}`, t, 0) < .99) continue;
+      if (!(c.grounded ?? c.target.startsWith('foot')) || tl.value(`${this.id}.${c.target}`, t, 0) < .99) continue;
       const upper = this.joints[c.upper]!, lower = this.joints[c.lower]!, card = this.painted.get(c.lower)!;
       this.root.updateMatrixWorld(true);
       const q = targetInPlane(upper.parent!, c.target, upper.position.z + lower.position.z + .016);

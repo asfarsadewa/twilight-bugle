@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.6-sunburst",
+  "mode": "edit",
+  "size": "1024x1024",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "quality": "high",
+  "background": "transparent",
+  "prompt": "prompts/tomas-legs.prompt",
+  "prompt_sha256": "4855f69da79ce420d4f8847d4a679ceaa87501ec6790d5c49d1e49fd30609994",
+  "raw_sha256": "aa2b9dadbcce1a0c909e146aed644915aaf61301856ab5b331a7e471ebeee01e",
+  "generation_seconds": 33.4,
+  "reference": "key-art.png",
+  "reference_sha256": "b37f49869aa8bf32e47a8133c69c6758594f31cf90a4845e79c099a8b50a7bbe",
+  "cut_files": {
+    "tomas-thighA.webp": "b938af2fe9d628471a863734d35834b70b81d7d666a4b0826334bfe31ab7800e",
+    "tomas-thighB.webp": "65cd4225cce456621473de67989ca8e8019d0aa7e1029438d5b31e9fde9e9b60",
+    "tomas-shinA.webp": "5657c8ebee456f2664df35a64b66c302956da3cbc8faccc36d0ecaf5244c37d1",
+    "tomas-shinB.webp": "6eacc5534f207860b9a19f99314f81575986e31dc89960fbb42c437c891763e2"
+  }
+}

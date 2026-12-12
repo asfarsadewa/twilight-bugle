@@ -91,6 +91,8 @@ export interface PuppetChain {
   /** The contact point on the lower part, in image coordinates. */
   end: Pt;
   target: 'handA' | 'handB' | 'footA' | 'footB';
+  /** A front leg can use a hand channel while still supporting the body. */
+  grounded?: boolean;
   /** Which way the elbow or knee bends. */
   bend: 1 | -1;
 }
@@ -130,10 +132,12 @@ export interface Line {
   py?: string;
   en?: string;
   fr?: string;
+  es?: string;
   jv?: string;
   ko?: string;
   it?: string;
   ja?: string;
+  ru?: string;
   id?: string;
   start: number;
   end: number;
@@ -142,7 +146,7 @@ export interface Line {
 export interface Master {
   take: string;
   /** The sung language. */
-  sung?: 'zh' | 'id' | 'en' | 'fr' | 'jv' | 'ko' | 'it' | 'ja' | 'ru';
+  sung?: 'zh' | 'id' | 'en' | 'fr' | 'es' | 'jv' | 'ko' | 'it' | 'ja' | 'ru';
   duration: number;
   bpm: number;
   beats: number[];
@@ -167,8 +171,8 @@ export interface Production {
   id: string;
   /** The show number. The posters on the house wall hang in this order. */
   no: number;
-  /** Titles. A song in French, Javanese, Korean, Italian, Japanese or Russian adds its title in that language. A song with a Gaelic refrain adds its Gaelic title. */
-  title: { zh: string; en: string; id: string; fr?: string; jv?: string; ko?: string; it?: string; ja?: string; gd?: string; ru?: string };
+  /** A show can add its own title in the sung language. */
+  title: { zh: string; en: string; id: string; fr?: string; es?: string; jv?: string; ko?: string; it?: string; ja?: string; gd?: string; ru?: string };
   /** Poster art for the house wall. Plain bands at the top and the bottom take the printed titles. */
   poster: string;
   audio: string;
@@ -186,6 +190,6 @@ export interface Production {
   /** Singer names and colours for the surtitles. */
   voices: Record<string, { name: string; color: string }>;
   /** Which language leads the surtitles and which follows. English and pinyin are on demand. */
-  surtitles?: { main: 'zh' | 'id' | 'en' | 'fr' | 'jv' | 'ko' | 'it' | 'ja' | 'ru'; second: 'zh' | 'id' | 'en' | 'fr' | 'jv' | 'ko' | 'it' | 'ja' | 'ru' };
+  surtitles?: { main: NonNullable<Master['sung']>; second: NonNullable<Master['sung']> };
   cues(c: CueContext): void;
 }

@@ -1,0 +1,15 @@
+{
+  "model": "gpt-image-2.6-sunburst",
+  "mode": "generate",
+  "size": "1536x1024",
+  "image_size": [
+    1536,
+    1024
+  ],
+  "quality": "high",
+  "background": "opaque",
+  "prompt": "prompts/key-art.prompt",
+  "prompt_sha256": "6186dfc77ddde93b50d8afff6e562d2654b676fb848fdf732914cdc0cb21196d",
+  "raw_sha256": "b37f49869aa8bf32e47a8133c69c6758594f31cf90a4845e79c099a8b50a7bbe",
+  "generation_seconds": 40.5
+}

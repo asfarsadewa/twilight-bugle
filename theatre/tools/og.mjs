@@ -40,7 +40,7 @@ const roman = (n) => ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX'
 const leadOf = (s) => s.title.gd ?? (s.sung === 'zh' ? s.title.zh : (s.title[s.sung] ?? s.title.en));
 const underOf = (s) => (s.title.gd ? ['en', 'id'] : UNDER[s.sung] ?? ['en', 'id']);
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-const UNDER = { zh: ['en', 'id'], id: ['en', 'zh'], en: ['id', 'zh'], fr: ['zh', 'id'], jv: ['zh', 'en'], ko: ['id', 'en'], it: ['id', 'en'], ja: ['id', 'en'], ru: ['id', 'en'] };
+const UNDER = { zh: ['en', 'id'], id: ['en', 'zh'], en: ['id', 'zh'], fr: ['zh', 'id'], es: ['id', 'en'], jv: ['zh', 'en'], ko: ['id', 'en'], it: ['id', 'en'], ja: ['id', 'en'], ru: ['id', 'en'] };
 
 async function shoot(html, file) {
   await page.setContent(html, { waitUntil: 'networkidle' });

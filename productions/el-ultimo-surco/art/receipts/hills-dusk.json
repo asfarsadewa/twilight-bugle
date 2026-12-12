@@ -1,0 +1,20 @@
+{
+  "model": "gpt-image-2.6-sunburst",
+  "mode": "edit",
+  "size": "1536x1024",
+  "image_size": [
+    1536,
+    1024
+  ],
+  "quality": "high",
+  "background": "transparent",
+  "prompt": "prompts/hills-dusk.prompt",
+  "prompt_sha256": "c1d467d0abe3beb48cb6f1561b675bc2fb73fbfc0908edcaa036c43ffebae93c",
+  "raw_sha256": "4b085240dff1f3497e10cb60a9cea7b37cb014f4f03a68f4a5c64ae92914ac4d",
+  "generation_seconds": 29.6,
+  "reference": "key-art.png",
+  "reference_sha256": "b37f49869aa8bf32e47a8133c69c6758594f31cf90a4845e79c099a8b50a7bbe",
+  "cut_files": {
+    "hills-dusk.webp": "5027c1328e5443144652c696eb8d6fd15bc0e4ea8f3f093c7d1adff66466b861"
+  }
+}

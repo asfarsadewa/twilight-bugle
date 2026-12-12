@@ -1,0 +1,21 @@
+{
+  "model": "gpt-image-2.6-sunburst",
+  "mode": "edit",
+  "size": "1536x1024",
+  "image_size": [
+    1536,
+    1024
+  ],
+  "quality": "high",
+  "background": "transparent",
+  "prompt": "prompts/mora-core.prompt",
+  "prompt_sha256": "06fcdcd142a6c53ec00981d02f9eb0b7db366cc529c7cb5ae911be48354ad565",
+  "raw_sha256": "521d6d82756ef9476b36016eb3d771523a4cf99d2ae06eb3b2175953bb8ed8f8",
+  "generation_seconds": 30.8,
+  "reference": "key-art.png",
+  "reference_sha256": "b37f49869aa8bf32e47a8133c69c6758594f31cf90a4845e79c099a8b50a7bbe",
+  "cut_files": {
+    "mora-head.webp": "cd347f8e37e5947cceefd5dc033ce35b38b80ee3e70f7a2c3a937ecf768ba89a",
+    "mora-body.webp": "5caed7d95ad256c885d5db6e68d7780c69c9f27c66fcb440698f73017a540954"
+  }
+}

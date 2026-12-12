@@ -1,0 +1,20 @@
+{
+  "model": "gpt-image-2.6-sunburst",
+  "mode": "edit",
+  "size": "1024x1024",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "quality": "high",
+  "background": "transparent",
+  "prompt": "prompts/ines-torso.prompt",
+  "prompt_sha256": "ce6c945d32d7314d6f29cd93472293d16bd34d6ba86cf0eb5a992fa7c6a4e3b6",
+  "raw_sha256": "31c92731bebdc9165481bd83479ca0600b6cc5a6cfdb0c771d5c7966c898780e",
+  "generation_seconds": 33.4,
+  "reference": "key-art.png",
+  "reference_sha256": "b37f49869aa8bf32e47a8133c69c6758594f31cf90a4845e79c099a8b50a7bbe",
+  "cut_files": {
+    "ines-body.webp": "3702c65a61c3416fe82a63e89f704f98d71ad7b825f563a7fe1366cdebc36f44"
+  }
+}

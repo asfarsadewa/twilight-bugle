@@ -1,0 +1,2 @@
+# The artwork receipts hash the exact prompt bytes, including line endings.
+art/prompts/*.prompt -text whitespace=cr-at-eol

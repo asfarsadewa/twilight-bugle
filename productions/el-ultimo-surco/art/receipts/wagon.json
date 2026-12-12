@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.6-sunburst",
+  "mode": "edit",
+  "size": "1536x1024",
+  "image_size": [
+    1536,
+    1024
+  ],
+  "quality": "high",
+  "background": "transparent",
+  "prompt": "prompts/wagon.prompt",
+  "prompt_sha256": "301975d36a1aff1e50aac631a3b22aa1c33fb5ddc8708c05b261d3e6d1ab87e2",
+  "raw_sha256": "11b1b86ea7a8612bd40e8fa688927d3afa3ea931984736feaf48f10a5a1e789b",
+  "generation_seconds": 36.4,
+  "reference": "key-art.png",
+  "reference_sha256": "b37f49869aa8bf32e47a8133c69c6758594f31cf90a4845e79c099a8b50a7bbe",
+  "cut_files": {
+    "wagon-bed.webp": "2496b24136536bf9c0eb650500503b24769ef078c6bffca4e2c1226b47c92fed",
+    "wheel.webp": "196b367a3560cdbf6fc7e7df9fa3a6687542f13b408908ccc1d495a2bd79833d",
+    "handcart-bed.webp": "1823f65966aeb8d18f2c19cff98f34da084833e65d53df11cb07dad280863dc5",
+    "ramp.webp": "2dda96f8ffd22b225b35b7d699a1e6e21834dbc132758ca4df3cf92fa5c79228"
+  }
+}

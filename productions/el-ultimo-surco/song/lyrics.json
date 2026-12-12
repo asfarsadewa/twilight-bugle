@@ -1,0 +1,556 @@
+{
+ "sung": "es",
+ "sections": [
+  {
+   "id": "overture",
+   "note": "instrumental"
+  },
+  {
+   "id": "beam",
+   "lines": [
+    {
+     "section": "beam",
+     "who": "tomas",
+     "es": "Tira, Mora, un palmo más.",
+     "sung": "Tira, Mora, un palmo más.",
+     "id": "Tarik, Mora, sejengkal lagi.",
+     "en": "Pull, Mora, one handspan more."
+    },
+    {
+     "section": "beam",
+     "who": "tomas",
+     "es": "Ya está la viga en su sitio.",
+     "sung": "Ya está la viga en su sitio.",
+     "id": "Baloknya sudah di tempat.",
+     "en": "The beam is in place."
+    },
+    {
+     "section": "beam",
+     "who": "tomas",
+     "es": "¿Dónde ponemos el clavo",
+     "sung": "¿Dónde ponemos el clavo",
+     "id": "Di mana kita pasang paku",
+     "en": "Where shall we put the nail"
+    },
+    {
+     "section": "beam",
+     "who": "tomas",
+     "es": "para colgar su cubo, Inés?",
+     "sung": "para colgar su cubo, Inés?",
+     "id": "untuk menggantung embernya, Inés?",
+     "en": "to hang her bucket, Inés?"
+    }
+   ]
+  },
+  {
+   "id": "pad",
+   "lines": [
+    {
+     "section": "pad",
+     "who": "ines",
+     "es": "Aquí, padre, de puntillas.",
+     "sung": "Aquí, padre, de puntillas.",
+     "id": "Di sini, Ayah. Aku berjinjit.",
+     "en": "Here, Father, on tiptoe."
+    },
+    {
+     "section": "pad",
+     "who": "ines",
+     "es": "Con el cubo… más abajo.",
+     "sung": "Con el cubo… más abajo.",
+     "id": "Kalau dengan ember… lebih rendah.",
+     "en": "With the bucket… a little lower."
+    },
+    {
+     "section": "pad",
+     "who": "ines",
+     "es": "Ay, Mora, mira qué raya",
+     "sung": "Ay, Mora, mira qué raya",
+     "id": "Ah, Mora, lihat bekas garis",
+     "en": "Oh, Mora, look at the mark"
+    },
+    {
+     "section": "pad",
+     "who": "ines",
+     "es": "te ha dejado la correa.",
+     "sung": "te ha dejado la correa.",
+     "id": "yang ditinggalkan tali itu.",
+     "en": "the strap has left on you."
+    },
+    {
+     "section": "pad",
+     "who": "ines",
+     "es": "Doblo un trozo de mi manga",
+     "sung": "Doblo un trozo de mi manga",
+     "id": "Kulipat sepotong kain dari lenganku",
+     "en": "I fold a piece of my sleeve"
+    },
+    {
+     "section": "pad",
+     "who": "ines",
+     "es": "entre el cuero y tu piel.",
+     "sung": "entre el cuero y tu piel.",
+     "id": "di antara kulitmu dan tali itu.",
+     "en": "between the leather and your skin."
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "lines": [
+    {
+     "section": "home",
+     "who": "ines",
+     "es": "Despacio, Mora, despacio.",
+     "sung": "Despacio, Mora, despacio.",
+     "id": "Pelan-pelan, Mora, pelan-pelan.",
+     "en": "Easy, Mora, easy."
+    },
+    {
+     "section": "home",
+     "who": "ines",
+     "es": "Hasta el olivo y a casa.",
+     "sung": "Hasta el olivo y a casa.",
+     "id": "Sampai pohon zaitun, lalu pulang.",
+     "en": "As far as the olive tree, then home."
+    },
+    {
+     "section": "home",
+     "who": "ines",
+     "es": "Despacio, Mora, despacio,",
+     "sung": "Despacio, Mora, despacio,",
+     "id": "Pelan-pelan, Mora, pelan-pelan,",
+     "en": "Easy, Mora, easy,"
+    },
+    {
+     "section": "home",
+     "who": "ines",
+     "es": "que voy detrás de ti.",
+     "sung": "que voy detrás de ti.",
+     "id": "aku berjalan di belakangmu.",
+     "en": "I’m walking behind you."
+    }
+   ]
+  },
+  {
+   "id": "years",
+   "note": "instrumental"
+  },
+  {
+   "id": "older",
+   "lines": [
+    {
+     "section": "older",
+     "who": "ines",
+     "es": "Ya no me alzo de puntillas",
+     "sung": "Ya no me alzo de puntillas",
+     "id": "Aku tak perlu berjinjit lagi",
+     "en": "I don’t have to stand on tiptoe now"
+    },
+    {
+     "section": "older",
+     "who": "ines",
+     "es": "para descolgar tu cubo.",
+     "sung": "para descolgar tu cubo.",
+     "id": "untuk menurunkan embermu.",
+     "en": "to take your bucket down."
+    },
+    {
+     "section": "older",
+     "who": "ines",
+     "es": "Antes venías al oírlo.",
+     "sung": "Antes venías al oírlo.",
+     "id": "Dulu kau datang saat mendengarnya.",
+     "en": "You used to come when you heard it."
+    },
+    {
+     "section": "older",
+     "who": "ines",
+     "es": "Hoy te lo acerco yo.",
+     "sung": "Hoy te lo acerco yo.",
+     "id": "Hari ini kubawakan kepadamu.",
+     "en": "Today I’ll bring it to you."
+    },
+    {
+     "section": "older",
+     "who": "ines",
+     "es": "El último surco, Mora,",
+     "sung": "El último surco, Mora,",
+     "id": "Alur terakhir, Mora,",
+     "en": "The last furrow, Mora,"
+    },
+    {
+     "section": "older",
+     "who": "ines",
+     "es": "se nos quedó a medio abrir.",
+     "sung": "se nos quedó a medio abrir.",
+     "id": "terbuka baru separuh.",
+     "en": "we only got it half open."
+    }
+   ]
+  },
+  {
+   "id": "rent",
+   "lines": [
+    {
+     "section": "rent",
+     "who": "tomas",
+     "es": "Abrí una espiga en la mano.",
+     "sung": "Abrí una espiga en la mano.",
+     "id": "Kubuka satu bulir gandum di tanganku.",
+     "en": "I split an ear of wheat in my hand."
+    },
+    {
+     "section": "rent",
+     "who": "tomas",
+     "es": "Ni un solo grano cayó.",
+     "sung": "Ni un solo grano cayó.",
+     "id": "Tak satu pun biji jatuh.",
+     "en": "Not a single grain fell."
+    },
+    {
+     "section": "rent",
+     "who": "tomas",
+     "es": "Vendí la mesa y las sillas.",
+     "sung": "Vendí la mesa y las sillas.",
+     "id": "Kujual meja dan kursi.",
+     "en": "I sold the table and chairs."
+    },
+    {
+     "section": "rent",
+     "who": "tomas",
+     "es": "Con eso pago la mitad.",
+     "sung": "Con eso pago la mitad.",
+     "id": "Hasilnya cukup untuk separuh.",
+     "en": "That will pay half."
+    },
+    {
+     "section": "rent",
+     "who": "tomas",
+     "es": "Mañana entrego la renta",
+     "sung": "Mañana entrego la renta",
+     "id": "Besok kubayar sewanya",
+     "en": "Tomorrow I hand over the rent"
+    },
+    {
+     "section": "rent",
+     "who": "tomas",
+     "es": "o entrego la llave, Inés.",
+     "sung": "o entrego la llave, Inés.",
+     "id": "atau kuserahkan kuncinya, Inés.",
+     "en": "or I hand over the key, Inés."
+    }
+   ]
+  },
+  {
+   "id": "before_sale",
+   "lines": [
+    {
+     "section": "before_sale",
+     "who": "both",
+     "es": "Despacio, Mora, despacio.",
+     "sung": "Despacio, Mora, despacio.",
+     "id": "Pelan-pelan, Mora, pelan-pelan.",
+     "en": "Easy, Mora, easy."
+    },
+    {
+     "section": "before_sale",
+     "who": "both",
+     "es": "Hasta el olivo y a casa.",
+     "sung": "Hasta el olivo y a casa.",
+     "id": "Sampai pohon zaitun, lalu pulang.",
+     "en": "As far as the olive tree, then home."
+    },
+    {
+     "section": "before_sale",
+     "who": "both",
+     "es": "Despacio, Mora, despacio,",
+     "sung": "Despacio, Mora, despacio,",
+     "id": "Pelan-pelan, Mora, pelan-pelan,",
+     "en": "Easy, Mora, easy,"
+    },
+    {
+     "section": "before_sale",
+     "who": "both",
+     "es": "que voy detrás de ti.",
+     "sung": "que voy detrás de ti.",
+     "id": "aku berjalan di belakangmu.",
+     "en": "I’m walking behind you."
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "note": "instrumental"
+  },
+  {
+   "id": "untie",
+   "lines": [
+    {
+     "section": "untie",
+     "who": "ines",
+     "es": "Padre, conozco ese carro.",
+     "sung": "Padre, conozco ese carro.",
+     "id": "Ayah, aku kenal gerobak itu.",
+     "en": "Father, I know that wagon."
+    },
+    {
+     "section": "untie",
+     "who": "ines",
+     "es": "Ese va al matadero.",
+     "sung": "Ese va al matadero.",
+     "id": "Gerobak itu menuju rumah jagal.",
+     "en": "That one goes to the slaughterhouse."
+    },
+    {
+     "section": "untie",
+     "who": "ines",
+     "es": "Mora, ya deshice el nudo.",
+     "sung": "Mora, ya deshice el nudo.",
+     "id": "Mora, simpulnya sudah kulepas.",
+     "en": "Mora, I’ve undone the knot."
+    },
+    {
+     "section": "untie",
+     "who": "ines",
+     "es": "Date la vuelta. Ven conmigo.",
+     "sung": "Date la vuelta. Ven conmigo.",
+     "id": "Berbaliklah. Ikut aku.",
+     "en": "Turn around. Come with me."
+    }
+   ]
+  },
+  {
+   "id": "ramal",
+   "lines": [
+    {
+     "section": "ramal",
+     "who": "tomas",
+     "es": "Le doy al hombre el ramal.",
+     "sung": "Le doy al hombre el ramal.",
+     "id": "Kuserahkan tali tuntun itu kepadanya.",
+     "en": "I put the lead in the man’s hand."
+    },
+    {
+     "section": "ramal",
+     "who": "tomas",
+     "es": "Mora tantea el tablón",
+     "sung": "Mora tantea el tablón",
+     "id": "Mora menguji papan dengan kukunya",
+     "en": "Mora tests the plank with a hoof"
+    },
+    {
+     "section": "ramal",
+     "who": "tomas",
+     "es": "y vuelve una oreja hacia mí.",
+     "sung": "y vuelve una oreja hacia mí.",
+     "id": "dan memalingkan sebelah telinga ke arahku.",
+     "en": "and turns one ear back towards me."
+    },
+    {
+     "section": "ramal",
+     "who": "tomas",
+     "es": "Y yo, para que suba…",
+     "sung": "Y yo, para que suba…",
+     "id": "Dan aku, supaya ia mau naik…",
+     "en": "And I, to coax her up…"
+    }
+   ]
+  },
+  {
+   "id": "farewell",
+   "lines": [
+    {
+     "section": "farewell",
+     "who": "tomas",
+     "es": "Despacio, Mora, despacio.",
+     "sung": "Despacio, Mora, despacio.",
+     "id": "Pelan-pelan, Mora, pelan-pelan.",
+     "en": "Easy, Mora, easy."
+    }
+   ]
+  },
+  {
+   "id": "departure",
+   "note": "instrumental"
+  },
+  {
+   "id": "return",
+   "lines": [
+    {
+     "section": "return",
+     "who": "tomas",
+     "es": "Ya está pagada la renta.",
+     "sung": "Ya está pagada la renta.",
+     "id": "Sewanya sudah dibayar.",
+     "en": "The rent is paid."
+    },
+    {
+     "section": "return",
+     "who": "tomas",
+     "es": "Tiramos los dos del carro.",
+     "sung": "Tiramos los dos del carro.",
+     "id": "Kita berdua menarik gerobak.",
+     "en": "The two of us pull the cart."
+    },
+    {
+     "section": "return",
+     "who": "tomas",
+     "es": "Abre tú el portón, Inés.",
+     "sung": "Abre tú el portón, Inés.",
+     "id": "Bukakan pintu pagar, Inés.",
+     "en": "Open the gate, Inés."
+    },
+    {
+     "section": "return",
+     "who": "tomas",
+     "es": "Ayúdame con el saco.",
+     "sung": "Ayúdame con el saco.",
+     "id": "Bantu aku menurunkan karungnya.",
+     "en": "Help me with the sack."
+    }
+   ]
+  },
+  {
+   "id": "bucket",
+   "lines": [
+    {
+     "section": "bucket",
+     "who": "ines",
+     "es": "Descuelgo el cubo del clavo.",
+     "sung": "Descuelgo el cubo del clavo.",
+     "id": "Kuturunkan ember dari paku.",
+     "en": "I take the bucket off its nail."
+    },
+    {
+     "section": "bucket",
+     "who": "ines",
+     "es": "Lo vuelvo a colgar vacío.",
+     "sung": "Lo vuelvo a colgar vacío.",
+     "id": "Kugantung kembali, tetap kosong.",
+     "en": "I hang it back up empty."
+    },
+    {
+     "section": "bucket",
+     "who": "ines",
+     "es": "El saco, bájalo tú.",
+     "sung": "El saco, bájalo tú.",
+     "id": "Karung itu turunkan sendiri.",
+     "en": "Unload the sack yourself."
+    }
+   ]
+  },
+  {
+   "id": "night",
+   "note": "instrumental"
+  },
+  {
+   "id": "harness",
+   "lines": [
+    {
+     "section": "harness",
+     "who": "ines",
+     "es": "Al alba sacas el arado.",
+     "sung": "Al alba sacas el arado.",
+     "id": "Saat fajar kau keluarkan bajak.",
+     "en": "At dawn you bring out the plough."
+    },
+    {
+     "section": "harness",
+     "who": "ines",
+     "es": "Te echas su correa al hombro.",
+     "sung": "Te echas su correa al hombro.",
+     "id": "Kau lilitkan talinya di bahumu.",
+     "en": "You slip her strap over your shoulder."
+    },
+    {
+     "section": "harness",
+     "who": "ines",
+     "es": "Espera un momento, padre.",
+     "sung": "Espera un momento, padre.",
+     "id": "Tunggu sebentar, Ayah.",
+     "en": "Wait a moment, Father."
+    },
+    {
+     "section": "harness",
+     "who": "ines",
+     "es": "Ya sé dónde va a doler.",
+     "sung": "Ya sé dónde va a doler.",
+     "id": "Aku tahu di mana rasanya akan sakit.",
+     "en": "I know where it will hurt."
+    },
+    {
+     "section": "harness",
+     "who": "ines",
+     "es": "Doblo aquel trozo de manga",
+     "sung": "Doblo aquel trozo de manga",
+     "id": "Kulipat lagi potongan kain lenganku",
+     "en": "I fold that same piece of my sleeve"
+    },
+    {
+     "section": "harness",
+     "who": "ines",
+     "es": "entre el cuero y tu piel.",
+     "sung": "entre el cuero y tu piel.",
+     "id": "di antara kulitmu dan tali itu.",
+     "en": "between the leather and your skin."
+    }
+   ]
+  },
+  {
+   "id": "last_furrow",
+   "lines": [
+    {
+     "section": "last_furrow",
+     "who": "ines",
+     "es": "Despacio, padre, despacio.",
+     "sung": "Despacio, padre, despacio.",
+     "id": "Pelan-pelan, Ayah, pelan-pelan.",
+     "en": "Easy, Father, easy."
+    },
+    {
+     "section": "last_furrow",
+     "who": "ines",
+     "es": "Hasta el olivo y a casa.",
+     "sung": "Hasta el olivo y a casa.",
+     "id": "Sampai pohon zaitun, lalu pulang.",
+     "en": "As far as the olive tree, then home."
+    },
+    {
+     "section": "last_furrow",
+     "who": "ines",
+     "es": "Despacio, padre, despacio,",
+     "sung": "Despacio, padre, despacio,",
+     "id": "Pelan-pelan, Ayah, pelan-pelan,",
+     "en": "Easy, Father, easy,"
+    },
+    {
+     "section": "last_furrow",
+     "who": "ines",
+     "es": "que voy detrás de ti.",
+     "sung": "que voy detrás de ti.",
+     "id": "aku berjalan di belakangmu.",
+     "en": "I’m walking behind you."
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "note": "instrumental"
+  }
+ ],
+ "voices": {
+  "tomas": {
+   "name": "Tomás",
+   "heard": "male"
+  },
+  "ines": {
+   "name": "Inés",
+   "heard": "female"
+  },
+  "both": {
+   "name": "Inés y Tomás",
+   "heard": "both"
+  }
+ }
+}
