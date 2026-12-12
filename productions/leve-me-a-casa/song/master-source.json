@@ -1,0 +1,15 @@
+{
+  "title": "Leve-me a Casa",
+  "take": "t3",
+  "take_title": "O cachecol",
+  "model": "lyria-3.5",
+  "source_name": "takes/t3/original.wav",
+  "sha256": "92f09d8c31237536aa7eac6c5d0e66c375bfca833f292376a2dfc872823e1888",
+  "duration": 176.714667,
+  "sample_rate": 48000,
+  "channels": 2,
+  "master_copy_of": "takes/t3/take.mp3",
+  "master_sha256": "a2e43b87225e27220bb0fffff51c6873eedf669f1eaed41ca0dd0c784345c093",
+  "timing": "Cached Scribe word boundaries with vocal release corrections",
+  "roles": "Written parts for Rosa and Manuel"
+}

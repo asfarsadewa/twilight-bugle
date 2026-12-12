@@ -1,0 +1,274 @@
+{
+  "title": {
+    "pt": "Leve-me a Casa",
+    "en": "Take Me Home",
+    "id": "Antar Aku Pulang",
+    "zh": "请送我回家"
+  },
+  "sung": "pt",
+  "subs": [
+    "en",
+    "id"
+  ],
+  "voices": {
+    "manuel": {
+      "name": "Manuel",
+      "voice": "weathered male baritone",
+      "heard": "male",
+      "tag": "Male"
+    },
+    "rosa": {
+      "name": "Rosa",
+      "voice": "mature female mezzo-soprano",
+      "heard": "female",
+      "tag": "Female"
+    }
+  },
+  "about": "In Lisbon, after fifty years of marriage, Rosa asks a stranger to help her find her husband. Manuel offers her his arm.",
+  "sections": [
+    {
+      "id": "intro",
+      "label": "Intro",
+      "note": "instrumental, guitar plays the chorus melody alone"
+    },
+    {
+      "id": "sheet",
+      "label": "Verse 1",
+      "note": "intimate",
+      "lines": [
+        {
+          "who": "manuel",
+          "pt": "Tu pegas numa ponta, eu na outra,",
+          "en": "You take one end, I take the other,",
+          "id": "Kau pegang ujung sana, aku ujung sini,"
+        },
+        {
+          "who": "manuel",
+          "pt": "do último lençol do estendal.",
+          "en": "of the last sheet on the line.",
+          "id": "seprai terakhir di jemuran."
+        },
+        {
+          "who": "manuel",
+          "pt": "A cada dobra, um passo.",
+          "en": "With every fold, a step.",
+          "id": "Setiap lipatan, selangkah."
+        },
+        {
+          "who": "manuel",
+          "pt": "À terceira, dou-te um beijo.",
+          "en": "At the third, I kiss you.",
+          "id": "Di lipatan ketiga, kucium kau."
+        },
+        {
+          "who": "manuel",
+          "pt": "E tu desfazes a última dobra",
+          "en": "And you undo the last fold",
+          "id": "Lalu kau buka lipatan terakhir"
+        },
+        {
+          "who": "manuel",
+          "pt": "só para a fazermos outra vez.",
+          "en": "just so we can do it again.",
+          "id": "agar bisa kita ulangi lagi."
+        }
+      ]
+    },
+    {
+      "id": "amor",
+      "label": "Chorus 1",
+      "note": "a single soaring tune",
+      "lines": [
+        {
+          "who": "rosa",
+          "pt": "Leva-me a casa, amor,",
+          "en": "Take me home, my love,",
+          "id": "Antar aku pulang, sayang,"
+        },
+        {
+          "who": "rosa",
+          "pt": "pela rua mais comprida.",
+          "en": "down the longest street.",
+          "id": "lewat jalan yang paling panjang."
+        },
+        {
+          "who": "rosa",
+          "pt": "Leva-me a casa, amor,",
+          "en": "Take me home, my love,",
+          "id": "Antar aku pulang, sayang,"
+        },
+        {
+          "who": "rosa",
+          "pt": "temos a vida inteira para chegar.",
+          "en": "we have our whole lives to get there.",
+          "id": "masih ada seumur hidup untuk sampai."
+        }
+      ]
+    },
+    {
+      "id": "linen",
+      "label": "Interlude",
+      "note": "instrumental, the linen passes, fifty years go by"
+    },
+    {
+      "id": "pocket",
+      "label": "Verse 2",
+      "note": "older now, low voice",
+      "lines": [
+        {
+          "who": "manuel",
+          "pt": "Cinquenta anos de casados.",
+          "en": "Fifty years of marriage.",
+          "id": "Lima puluh tahun kita menikah."
+        },
+        {
+          "who": "manuel",
+          "pt": "Hoje, à porta do dezoito,",
+          "en": "Today, outside number eighteen,",
+          "id": "Hari ini, di depan rumah nomor delapan belas,"
+        },
+        {
+          "who": "manuel",
+          "pt": "quando te estendi a mão,",
+          "en": "when I held out my hand,",
+          "id": "saat kuulurkan tangan,"
+        },
+        {
+          "who": "manuel",
+          "pt": "escondeste a tua no bolso.",
+          "en": "you hid yours in your pocket.",
+          "id": "kau sembunyikan tanganmu di saku."
+        }
+      ]
+    },
+    {
+      "id": "senhor",
+      "label": "Chorus 2",
+      "note": "exact same melody, formal address now",
+      "lines": [
+        {
+          "who": "rosa",
+          "pt": "Leve-me a casa, senhor,",
+          "en": "Please take me home, sir,",
+          "id": "Tolong antar saya pulang, Pak,"
+        },
+        {
+          "who": "rosa",
+          "pt": "pela rua mais curta.",
+          "en": "down the shortest street.",
+          "id": "lewat jalan yang paling pendek."
+        },
+        {
+          "who": "rosa",
+          "pt": "Leve-me a casa, senhor,",
+          "en": "Please take me home, sir,",
+          "id": "Tolong antar saya pulang, Pak,"
+        },
+        {
+          "who": "rosa",
+          "pt": "o meu Manuel já deve andar à minha procura.",
+          "en": "my Manuel must be out looking for me.",
+          "id": "Manuel pasti sedang mencari saya."
+        }
+      ]
+    },
+    {
+      "id": "bow",
+      "label": "Answer",
+      "note": "a breath, then a gentle sung reply",
+      "lines": [
+        {
+          "who": "manuel",
+          "pt": "Pois não, minha senhora.",
+          "en": "Of course, madam.",
+          "id": "Tentu, Bu."
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "label": "Interlude",
+      "note": "instrumental, the street turns once"
+    },
+    {
+      "id": "key",
+      "label": "Bridge",
+      "note": "his private thought",
+      "lines": [
+        {
+          "who": "manuel",
+          "pt": "À porta azul, tirei a chave.",
+          "en": "At the blue door I took out the key.",
+          "id": "Di pintu biru kukeluarkan kunci."
+        },
+        {
+          "who": "manuel",
+          "pt": "Perguntaste-me onde a fui buscar.",
+          "en": "You asked where I got it.",
+          "id": "Kau tanya dari mana kudapatkan kunci itu."
+        }
+      ]
+    },
+    {
+      "id": "scarf",
+      "label": "Final chorus",
+      "note": "the tune returns, then the orchestra falls away",
+      "lines": [
+        {
+          "who": "rosa",
+          "pt": "Espere um pouco, senhor,",
+          "en": "Wait a moment, sir,",
+          "id": "Tunggu sebentar, Pak,"
+        },
+        {
+          "who": "rosa",
+          "pt": "vou buscar o cachecol.",
+          "en": "I’ll fetch his scarf.",
+          "id": "saya ambilkan syalnya."
+        },
+        {
+          "who": "rosa",
+          "pt": "Fui eu que o fiz para ele.",
+          "en": "I made it for him myself.",
+          "id": "Saya sendiri yang merajutnya."
+        },
+        {
+          "who": "rosa",
+          "pt": "Ele saiu sem o levar.",
+          "en": "He went out without it.",
+          "id": "Dia pergi tanpa membawanya."
+        },
+        {
+          "who": "rosa",
+          "pt": "Está tanto frio, senhor…",
+          "en": "It’s so cold, sir…",
+          "id": "Dingin sekali, Pak…"
+        },
+        {
+          "who": "rosa",
+          "pt": "Ajuda-me a procurá-lo?",
+          "en": "Will you help me look for him?",
+          "id": "Maukah Bapak membantu saya mencarinya?"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "label": "Last answer",
+      "note": "leave a full beat of silence, then very softly",
+      "lines": [
+        {
+          "who": "manuel",
+          "pt": "Pois não, minha senhora.",
+          "en": "Of course, madam.",
+          "id": "Tentu, Bu."
+        }
+      ]
+    },
+    {
+      "id": "street",
+      "label": "Outro",
+      "note": "instrumental only, two sets of footsteps and the unfinished guitar phrase"
+    }
+  ]
+}

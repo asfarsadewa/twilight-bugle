@@ -14,7 +14,7 @@ const Z = -0.2;
 
 type Lang = NonNullable<Production['master']['sung']>;
 /** The two titles under the lead, by the lead language. */
-const UNDER: Record<Lang, [Lang, Lang]> = { zh: ['en', 'id'], id: ['en', 'zh'], en: ['id', 'zh'], fr: ['zh', 'id'], es: ['id', 'en'], jv: ['zh', 'en'], ko: ['id', 'en'], it: ['id', 'en'], ja: ['id', 'en'], ru: ['id', 'en'] };
+const UNDER: Record<Lang, [Lang, Lang]> = { zh: ['en', 'id'], id: ['en', 'zh'], en: ['id', 'zh'], fr: ['zh', 'id'], es: ['id', 'en'], pt: ['id', 'en'], jv: ['zh', 'en'], ko: ['id', 'en'], it: ['id', 'en'], ja: ['id', 'en'], ru: ['id', 'en'] };
 
 interface Slot {
   id: string | null;
@@ -232,20 +232,29 @@ export async function printPoster(p: Production): Promise<HTMLCanvasElement> {
     l === 'zh' ? (px: number) => `900 ${px}px "Noto Serif SC", serif` : l === 'ko' ? (px: number) => `900 ${px}px "Noto Serif KR", serif` : l === 'ja' ? (px: number) => `900 ${px}px "Noto Serif JP", serif` : l === 'ru' ? (px: number) => `900 ${px}px "Playfair Display", serif` : big ? (px: number) => `400 ${px}px "Abril Fatface", serif` : (px: number) => `italic ${px}px "IM Fell English", serif`;
 
   // Top band: the title in the sung language.
+  const lettering = p.lightPosterInk ? '#fff1c4' : INK;
+  if (p.lightPosterInk) {
+    const shade = g.createLinearGradient(0, 0, 0, 190);
+    shade.addColorStop(0, 'rgba(7,16,39,.85)');
+    shade.addColorStop(.6, 'rgba(7,16,39,.68)');
+    shade.addColorStop(1, 'rgba(7,16,39,0)');
+    g.fillStyle = shade;
+    g.fillRect(0, 0, 1024, 190);
+  }
   const cjk = lead === 'zh' || lead === 'ko' || lead === 'ja';
   const top = p.title.gd ? p.title.gd.toUpperCase() : cjk ? title(lead) : title(lead).toUpperCase();
   fit(top, face(lead, true), cjk ? 88 : 76, 820);
-  ink(top, 512, 74, INK, cjk ? '14px' : '2px');
+  ink(top, 512, 74, lettering, cjk ? '14px' : '2px');
 
   // Bottom band: the other two titles and the house.
   const second = rest[0]!, third = rest[1]!;
   const t2 = second === 'zh' ? p.title.zh : title(second).toUpperCase();
   fit(t2, second === 'zh' ? face('zh', true) : face(second, true), second === 'zh' ? 54 : 44, 820);
-  ink(t2, 512, 1392, INK, second === 'zh' ? '8px' : '1px');
+  ink(t2, 512, 1392, lettering, second === 'zh' ? '8px' : '1px');
   fit(title(third), face(third, false), third === 'zh' ? 40 : 38, 820);
-  ink(title(third), 512, 1446, RED);
+  ink(title(third), 512, 1446, p.lightPosterInk ? '#ffc072' : RED);
   g.font = '700 22px "Playfair Display SC", serif';
-  ink(`The Twilight Bugle  ·  ${roman(p.no)}`, 512, 1494, INK, '6px');
+  ink(`The Twilight Bugle  ·  ${roman(p.no)}`, 512, 1494, lettering, '6px');
 
   wear(g, p.no);
   return c;

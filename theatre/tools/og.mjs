@@ -40,7 +40,7 @@ const roman = (n) => ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX'
 const leadOf = (s) => s.title.gd ?? (s.sung === 'zh' ? s.title.zh : (s.title[s.sung] ?? s.title.en));
 const underOf = (s) => (s.title.gd ? ['en', 'id'] : UNDER[s.sung] ?? ['en', 'id']);
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-const UNDER = { zh: ['en', 'id'], id: ['en', 'zh'], en: ['id', 'zh'], fr: ['zh', 'id'], es: ['id', 'en'], jv: ['zh', 'en'], ko: ['id', 'en'], it: ['id', 'en'], ja: ['id', 'en'], ru: ['id', 'en'] };
+const UNDER = { zh: ['en', 'id'], id: ['en', 'zh'], en: ['id', 'zh'], fr: ['zh', 'id'], es: ['id', 'en'], pt: ['id', 'en'], jv: ['zh', 'en'], ko: ['id', 'en'], it: ['id', 'en'], ja: ['id', 'en'], ru: ['id', 'en'] };
 
 async function shoot(html, file) {
   await page.setContent(html, { waitUntil: 'networkidle' });
@@ -82,7 +82,7 @@ for (const s of shows) {
       box-shadow: 0 30px 60px rgba(0,0,0,0.7); }
     .frame img { height: 558px; display: block; }
     .text { position: absolute; left: 72px; top: 70px; width: 610px; }
-    .kick { font: 700 19px/1 'Playfair Display SC', serif; letter-spacing: 0.32em; color: #e3bd6a; }
+    .kick { font: 700 19px/1 'Playfair Display SC', serif; letter-spacing: ${roman(s.no).length > 4 ? '0.23em' : '0.32em'}; color: #e3bd6a; }
     .lead { margin-top: 30px; ${leadCss} color: #fbf1dc; text-shadow: 0 3px 18px rgba(0,0,0,0.6); }
     .sub { margin-top: 18px; font: italic 30px/1.25 'IM Fell English', serif; color: #e9c98e; }
     .about { margin-top: 30px; font: italic 500 27px/1.35 'Cormorant Garamond', serif; color: #efe3cd; }

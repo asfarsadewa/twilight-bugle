@@ -195,6 +195,7 @@ export class Theatre {
   prefetch(p: Production) {
     for (const s of p.pieces) {
       const P = s.puppet;
+      for (const url of P?.expressions ?? []) loadTexture(url, this.renderer).catch(() => {});
       const arts = P ? [P.body, P.head, P.armA, P.armB, P.foreA, P.foreB, P.thighA, P.thighB, P.shinA, P.shinB].flatMap((part) => (part ? [part.art] : [])) : s.art ? [s.art] : [];
       for (const art of arts) {
         for (const url of [art.url, art.normalUrl]) if (url) loadTexture(url, this.renderer).catch(() => {});

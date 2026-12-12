@@ -1,0 +1,13 @@
+{
+  "model": "gpt-image-2.6-sunburst",
+  "mode": "generate",
+  "quality": "high",
+  "size": [
+    1536,
+    1024
+  ],
+  "prompt": "prompts/night.prompt",
+  "prompt_sha256": "553c62c9f30521ccdb436972df70239c1a3aaca1b5161b75eaab50ffc6cf2d06",
+  "file": "cut/night.webp",
+  "sha256": "a6b183e48c3224a67d5b7bcd8a1dc2e7f80ad2993e9446fb453f3fc9d508323b"
+}

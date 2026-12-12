@@ -5,7 +5,7 @@ import { wobble } from '../core/timeline.ts';
 import { LineSegments2 } from 'three/examples/jsm/lines/LineSegments2.js';
 import { LineSegmentsGeometry } from 'three/examples/jsm/lines/LineSegmentsGeometry.js';
 import { LineMaterial } from 'three/examples/jsm/lines/LineMaterial.js';
-import { cardboardMesh } from './cardboard.ts';
+import { cardboardMesh, loadTexture } from './cardboard.ts';
 
 // A piece on stage. Its channels on the timeline, all optional:
 //   <id>.out    0 in place, 1 gone by its route (flown out, slid into a wing, dropped through the trap)
@@ -30,6 +30,7 @@ export const STAGE = {
  * this table, so a piece never looks different in the changeover than it did in the show.
  */
 export const POSE = {
+  expression: 0, wind: 0, fold: 0,
   x: 0, y: 0, z: 0, rx: 0, rz: 0, s: 1, turn: 0, head: 0, headPitch: 0, armA: 0, armB: 0, glow: 0, strings: 1,
   foreA: 0, foreB: 0, thighA: 0, thighB: 0, shinA: 0, shinB: 0, lift: 0, held: 0,
   handA: 0, handAx: 0, handAy: 0, handAz: 0, handB: 0, handBx: 0, handBy: 0, handBz: 0,
@@ -261,6 +262,7 @@ export class Piece {
 export class Puppet extends Piece {
   private joints: Partial<Record<PuppetJoint, THREE.Group>> = {};
   private rests: Partial<Record<PuppetJoint, number>> = {};
+  private faces?: { material: THREE.MeshStandardMaterial; paints: THREE.Texture[] };
 
   override async build(renderer: THREE.WebGLRenderer): Promise<void> {
     const P = this.spec.puppet!;
@@ -302,6 +304,12 @@ export class Puppet extends Piece {
     await mountBody();
     await Promise.all([mount('head', P.head, -0.6), mount('armA', P.armA, 1), mount('armB', P.armB, 1.1), mount('thighA', P.thighA, -0.3), mount('thighB', P.thighB, -0.4)]);
     await Promise.all([mount('foreA', P.foreA, 0.3), mount('foreB', P.foreB, 0.3), mount('shinA', P.shinA, 0.3), mount('shinB', P.shinB, 0.3)]);
+    if (P.head && P.expressions?.length) {
+      const mesh = this.painted.get('head')!.mesh;
+      const material = (mesh.material as THREE.Material[])[1] as THREE.MeshStandardMaterial;
+      const paints = await Promise.all([P.head.art.url, ...P.expressions].map((url) => loadTexture(url, renderer)));
+      this.faces = { material, paints };
+    }
     this.addRigging();
   }
 
@@ -309,6 +317,11 @@ export class Puppet extends Piece {
     super.update(tl, t);
     if (!this.root.visible) return;
     const id = this.id;
+    if (this.faces) {
+      const { material, paints } = this.faces;
+      const index = Math.round(tl.value(`${id}.expression`, t));
+      material.map = material.emissiveMap = paints[index] ?? paints[0]!;
+    }
     const sing = tl.value(`${id}.sing`, t, 0);
     // The breath follows the spec id, so a piece that is renamed on its way out keeps the same breath.
     const life = wobble(t, this.spec.id.charCodeAt(0), 0.9);
@@ -378,6 +391,53 @@ export class Puppet extends Piece {
 
 const PUPPET_LIFE = (spec: PieceSpec) => spec.puppet?.life ?? 1;
 
+/** A printed panel held along its top edge. Pin the corners after posing both
+ * hands. The free hem catches the wind and gathers as the hands come together. */
+class Laundry extends Piece {
+  private panel!: THREE.Mesh<THREE.PlaneGeometry, THREE.MeshStandardMaterial>;
+  override async build(renderer: THREE.WebGLRenderer) {
+    const map = await loadTexture(this.spec.art!.url, renderer);
+    this.panel = new THREE.Mesh(new THREE.PlaneGeometry(1, 1, 40, 12),
+      new THREE.MeshStandardMaterial({ map, side: THREE.DoubleSide, roughness: .91, alphaTest: .4 }));
+    this.panel.frustumCulled = false;
+    this.panel.castShadow = true;
+    this.body.add(this.panel);
+  }
+  override updateLinks(pieces: Map<string, Piece>, tl: Timeline, t: number) {
+    if (!this.root.visible) return;
+    const r = this.spec.tether!;
+    const prefix = this.id.slice(0, -this.spec.id.length);
+    const a = pieces.get(prefix + r.from.piece)?.point(r.from.part, r.from.point);
+    const b = pieces.get(prefix + r.to.piece)?.point(r.to.part, r.to.point);
+    if (!a || !b) return;
+    this.root.updateMatrixWorld(true);
+    const wind = tl.value(this.id + '.wind', t);
+    const drop = tl.value(this.id + '.drop', t, r.width);
+    const sag = tl.value(this.id + '.sag', t, r.sag);
+    const fold = tl.value(this.id + '.fold', t);
+    const pos = this.panel.geometry.attributes.position!;
+    const point = new THREE.Vector3();
+    for (let j = 0; j <= 12; j++) {
+      const v = j / 12;
+      for (let i = 0; i <= 40; i++) {
+        const u = i / 40;
+        const billow = Math.sin(u * Math.PI);
+        const wave = Math.sin(u * Math.PI * 6 + v * 1.8 - t * 3.4);
+        point.lerpVectors(a, b, u);
+        point.x += v * v * wind * (.94 + .06 * wave);
+        point.y -= v * drop + sag * billow - Math.abs(wind) * v * (.38 + .08 * wave);
+        point.z += .008 + .038 * billow + v * (.021 + .012 * wave)
+          + fold * Math.sin(8 * Math.PI * u) * .041;
+        this.body.worldToLocal(point);
+        pos.setXYZ(j * 41 + i, point.x, point.y, point.z);
+      }
+    }
+    pos.needsUpdate = true;
+    this.panel.geometry.computeVertexNormals();
+  }
+  override dispose() { this.panel.material.dispose(); super.dispose(); }
+}
+
 /** Cloth uses the actual post-pose hand positions, including elbow bends and mirrored turns. */
 class Ribbon extends Piece {
   private cloth!: THREE.Mesh<THREE.PlaneGeometry, THREE.MeshStandardMaterial>;
@@ -417,5 +477,6 @@ class Ribbon extends Piece {
 }
 
 export function makePiece(spec: PieceSpec): Piece {
+  if (spec.kind === 'ribbon' && spec.art) return new Laundry(spec);
   return spec.kind === 'puppet' ? new Puppet(spec) : spec.kind === 'ribbon' ? new Ribbon(spec) : new Piece(spec);
 }

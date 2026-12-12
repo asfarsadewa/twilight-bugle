@@ -225,6 +225,12 @@
     .surtitles .py { font-size: 3vw; }
     .surtitles .tr { max-width: 94vw; gap: 3vw; }
   }
+  /* Fit the programme number and both title lines inside the paper's double rule. */
+  @media (orientation: portrait) and (max-width: 480px) {
+    .bill .tonight { font-size: min(4vw, 1.1rem); letter-spacing: 0.33em; padding-left: 0.33em; }
+    .bill .zh { font-size: min(10.5vw, 3.3rem); text-wrap: balance; }
+    .bill .en { font-size: min(7.4vw, 2.3rem); text-wrap: balance; }
+  }
   @media (orientation: portrait) and (pointer: coarse) {
     #turn { display: grid; position: absolute; top: 5vh; left: 0; right: 0; place-items: center; z-index: 2; pointer-events: none; }
     #turn .slip { padding: 0.6rem 1.1rem; color: var(--ink); transform: rotate(-0.6deg); background: var(--paper); box-shadow: 0 0.4rem 1rem rgba(0,0,0,0.6);

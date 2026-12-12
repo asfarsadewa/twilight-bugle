@@ -1,0 +1,83 @@
+{
+  "model": "lyria-3.5",
+  "status": "working_master",
+  "selected_take": "t3",
+  "input": "text",
+  "sketch": "takes/sketch/Leve-me-a-Casa.wav",
+  "reference": "takes/t3/original.wav",
+  "master": "master.mp3",
+  "timing": "master.json",
+  "provenance": "master-source.json",
+  "comparison": "takes/amor-senhor.mp3",
+  "takes": [
+    {
+      "take": "t1",
+      "title": "A última dobra",
+      "direction": "Closest to the sketch",
+      "model": "lyria-3.5",
+      "duration_seconds": 176.096,
+      "sha256": "07f780a28abaa292c024ca0f06acd0964c7b5f40a5494f3598cb19dba2275824",
+      "audio": "takes/t1/take.mp3",
+      "original": "takes/t1/original.wav",
+      "comparison_at": 0,
+      "source_windows": [
+        [
+          39.8,
+          49.5
+        ],
+        [
+          90.6,
+          98.72
+        ]
+      ],
+      "earcheck": "not_selected",
+      "lyrics_returned": 28
+    },
+    {
+      "take": "t2",
+      "title": "A rua mais comprida",
+      "direction": "Orchestral fado",
+      "model": "lyria-3.5",
+      "duration_seconds": 173.589,
+      "sha256": "5e6e28aca92877368738bd171255a8535a0e4fdecce90aedda96d69c76ecae2e",
+      "audio": "takes/t2/take.mp3",
+      "original": "takes/t2/original.wav",
+      "comparison_at": 20,
+      "source_windows": [
+        [
+          44,
+          58.3
+        ],
+        [
+          104.95,
+          118.4
+        ]
+      ],
+      "earcheck": "not_selected",
+      "lyrics_returned": 28
+    },
+    {
+      "take": "t3",
+      "title": "O cachecol",
+      "direction": "Late-night Lisbon",
+      "model": "lyria-3.5",
+      "duration_seconds": 176.715,
+      "sha256": "92f09d8c31237536aa7eac6c5d0e66c375bfca833f292376a2dfc872823e1888",
+      "audio": "takes/t3/take.mp3",
+      "original": "takes/t3/original.wav",
+      "comparison_at": 50,
+      "source_windows": [
+        [
+          35.95,
+          49.2
+        ],
+        [
+          101.65,
+          112.96
+        ]
+      ],
+      "earcheck": "selected_by_user",
+      "lyrics_returned": 28
+    }
+  ]
+}

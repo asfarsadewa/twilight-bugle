@@ -102,6 +102,8 @@ export interface PuppetSpec {
   height: number;
   body: PartSpec;
   head?: PartSpec;
+  /** Alternate paintings with the head's original cut and pin. Expression 0 restores the original. */
+  expressions?: string[];
   /** The arm that holds the prop: sword, lamp. */
   armA?: PartSpec;
   armB?: PartSpec;
@@ -133,6 +135,7 @@ export interface Line {
   en?: string;
   fr?: string;
   es?: string;
+  pt?: string;
   jv?: string;
   ko?: string;
   it?: string;
@@ -146,7 +149,7 @@ export interface Line {
 export interface Master {
   take: string;
   /** The sung language. */
-  sung?: 'zh' | 'id' | 'en' | 'fr' | 'es' | 'jv' | 'ko' | 'it' | 'ja' | 'ru';
+  sung?: 'zh' | 'id' | 'en' | 'fr' | 'es' | 'pt' | 'jv' | 'ko' | 'it' | 'ja' | 'ru';
   duration: number;
   bpm: number;
   beats: number[];
@@ -172,9 +175,11 @@ export interface Production {
   /** The show number. The posters on the house wall hang in this order. */
   no: number;
   /** A show can add its own title in the sung language. */
-  title: { zh: string; en: string; id: string; fr?: string; es?: string; jv?: string; ko?: string; it?: string; ja?: string; gd?: string; ru?: string };
+  title: { zh: string; en: string; id: string; fr?: string; es?: string; pt?: string; jv?: string; ko?: string; it?: string; ja?: string; gd?: string; ru?: string };
   /** Poster art for the house wall. Plain bands at the top and the bottom take the printed titles. */
   poster: string;
+  /** Use light lettering when the poster has dark bands above and below the painting. */
+  lightPosterInk?: boolean;
   audio: string;
   master: Master;
   pieces: PieceSpec[];
